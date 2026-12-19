@@ -10,7 +10,7 @@ export type Database = {
   // Allows to automatically instantiate createClient with right options
   // instead of createClient<Database, { PostgrestVersion: 'XX' }>(URL, KEY)
   __InternalSupabase: {
-    PostgrestVersion: "14.17"
+    PostgrestVersion: "17.1"
   }
   public: {
     Tables: {
@@ -22,6 +22,7 @@ export type Database = {
           role: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           content: string
           created_at?: string
@@ -49,6 +50,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           city?: string
           country?: string
@@ -73,52 +75,53 @@ export type Database = {
       }
       workspaces: {
         Row: {
-          business: Json
-          completed: Json
+          business: NonNullable<Json>
+          completed: NonNullable<Json>
           created_at: string
-          execution_plan: Json
-          industry_compliance: Json
-          intake: Json
-          lean_canvas: Json
-          notes: Json
+          execution_plan: NonNullable<Json>
+          industry_compliance: NonNullable<Json>
+          intake: NonNullable<Json>
+          lean_canvas: NonNullable<Json>
+          notes: NonNullable<Json>
           onboarded: boolean
-          plan: Json
-          pws: Json
-          readiness: Json
+          plan: NonNullable<Json>
+          pws: NonNullable<Json>
+          readiness: NonNullable<Json>
           stress_test: Json | null
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
-          business?: Json
-          completed?: Json
+          business?: NonNullable<Json>
+          completed?: NonNullable<Json>
           created_at?: string
-          execution_plan?: Json
-          industry_compliance?: Json
-          intake?: Json
-          lean_canvas?: Json
-          notes?: Json
+          execution_plan?: NonNullable<Json>
+          industry_compliance?: NonNullable<Json>
+          intake?: NonNullable<Json>
+          lean_canvas?: NonNullable<Json>
+          notes?: NonNullable<Json>
           onboarded?: boolean
-          plan?: Json
-          pws?: Json
-          readiness?: Json
+          plan?: NonNullable<Json>
+          pws?: NonNullable<Json>
+          readiness?: NonNullable<Json>
           stress_test?: Json | null
           updated_at?: string
           user_id: string
         }
         Update: {
-          business?: Json
-          completed?: Json
+          business?: NonNullable<Json>
+          completed?: NonNullable<Json>
           created_at?: string
-          execution_plan?: Json
-          industry_compliance?: Json
-          intake?: Json
-          lean_canvas?: Json
-          notes?: Json
+          execution_plan?: NonNullable<Json>
+          industry_compliance?: NonNullable<Json>
+          intake?: NonNullable<Json>
+          lean_canvas?: NonNullable<Json>
+          notes?: NonNullable<Json>
           onboarded?: boolean
-          plan?: Json
-          pws?: Json
-          readiness?: Json
+          plan?: NonNullable<Json>
+          pws?: NonNullable<Json>
+          readiness?: NonNullable<Json>
           stress_test?: Json | null
           updated_at?: string
           user_id?: string
